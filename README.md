@@ -19,6 +19,3 @@ npm run preview    # serves dist/ exactly as Pages will
 ```bash
 npm run build && cd dist && python3 -m http.server 8080
 ```
-
-Opening `dist/index.html` straight off the disk will not work — the pages are
-ES modules, and browsers block module scripts on `file://`.
