@@ -1,4 +1,4 @@
-# Kaung Myat Thu — Résumé
+# Kaung Myat Thu — Resume
 
 This repo is my resume and portfolio, published on GitHub Pages.
 
